@@ -1,3 +1,5 @@
+### [Back to Home page](https://github.com/jxcharlie1991/ToyProject/wiki)
+
 The second task is to write a shell script (to run on the Bourne shell) that allows a user to view, 
 add, or delete a setting in a configuration file **(config.txt)** that contains settings in the  form 
 **variable=value**. The following is an example of such configuration file:
