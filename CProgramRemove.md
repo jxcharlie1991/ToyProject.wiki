@@ -12,6 +12,7 @@ the following scenarios:
 Make sure your script is user-friendly and follows common sense (for example, when there is no 
 C program stored under the current directory your script should display a message and then 
 exit).
+### Sample Output
 
 To illustrate the behaviour of the script, the following are sample outputs, noting the '$' is the shell prompt.
 
