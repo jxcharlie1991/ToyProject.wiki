@@ -25,35 +25,43 @@ Here is a sample output of your script. The $ is the shell prompt. The texts in 
 
 ```
 $ ./setting.sh
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
 3. View a Setting
 4. View All Settings
 Q – Quit
+
 CHOICE: 1 &(user input)&
 Enter setting (format: ABCD=abcd): &(user simply presses the Enter/Return key)&
 New setting not entered
+
 Enter setting (format: ABCD=abcd): EDITOR &(user input)&
 Invalid setting &(A valid setting needs to contain a “=” sign)&
+
 Enter setting (format: ABCD=abcd): EDITOR= &(user input)&
 The variable name of the setting is: EDITOR
 The variable value of the setting is: 
 Invalid setting.
-&(Hint: To retrieve a variable name before the “=” sign, research the expr command’s ability in 
-handling strings)&
+&(Hint: To retrieve a variable name before the “=” sign, research the expr command’s ability in handling strings)&
+
 Enter setting (format: ABCD=abcd): =vi &(user input)&
 The variable name of the setting is: 
 The variable value of the setting is: vi
 Invalid setting.
+
 Enter setting (format: ABCD=abcd): 1EDITOR=vi &(user input)&
 The variable name of the setting is: 1EDITOR
 The variable value of the setting is: vi
 Invalid setting. The first character of a variable name cannot be a digit.
+
 Enter setting (format: ABCD=abcd): EDITOR=vi &(user input)&
 The variable name of the setting is: EDITOR
 The variable value of the setting is: vi
+
 New setting added.
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -61,10 +69,12 @@ New setting added.
 4. View All Settings
 Q - Quit
 CHOICE: 1 &(user input)&
+
 Enter setting (format: ABCD=abcd): USER=jchen &(user input)&
 The variable name of the setting is: USER
 The variable value of the setting is: jchen
 Variable exists. Changing the values of existing variables is not allowed.
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -72,8 +82,10 @@ Variable exists. Changing the values of existing variables is not allowed.
 4. View All Settings
 Q - Quit
 CHOICE: 2 &(user input)&
+
 Enter variable name: EDTOR &(user input)&
 Variable does not exist. &(Your script needs to check whether a variable exists or not)&
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -81,10 +93,12 @@ Variable does not exist. &(Your script needs to check whether a variable exists 
 4. View All Settings
 Q - Quit
 CHOICE: 2 &(user input)&
+
 Enter variable name: EDITOR &(user input)&
 EDITOR=vi
 Delete this setting (y/n)? y &(user input)&
 Setting deleted &(However, if user’s answer is n here, then the setting stays)&
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -92,8 +106,10 @@ Setting deleted &(However, if user’s answer is n here, then the setting stays)
 4. View All Settings
 Q - Quit
 CHOICE: 3 &(user input)&
+
 Enter variable name:USER1 &(user input)&
 Variable does not exist. &(Your script needs to check whether a variable exists or not)&
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -101,9 +117,11 @@ Variable does not exist. &(Your script needs to check whether a variable exists 
 4. View All Settings
 Q - Quit
 CHOICE: 3 &(user input)&
+
 Enter variable name: USER &(user input)&
 USER=abc 
 Requested setting displayed above.
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -111,6 +129,7 @@ Requested setting displayed above.
 4. View All Settings
 Q - Quit
 CHOICE: 4 &(user input)&
+
 HOME=/home/abc 
 HOST=alacritas 
 HOSTTYPE=sun4 
@@ -122,7 +141,8 @@ PS2=>
 SHELL=/usr/bin/tcsh 
 TZ=Australia/Tasmania 
 USER=abc 
-VENDOR=sun 
+VENDOR=sun
+ 
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
@@ -131,6 +151,7 @@ VENDOR=sun
 Q - Quit
 CHOICE: 5 &(user input)&
 Invalid choice.
+
 *** MENU ***
 1. Add a Setting
 2. Delete a Setting
