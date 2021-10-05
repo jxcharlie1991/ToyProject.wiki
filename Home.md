@@ -6,4 +6,6 @@ Each project would have descriptions, solutions and sometimes would have test ou
 
 [CProgramRemove](https://github.com/jxcharlie1991/ToyProject/wiki/CProgramRemove)
 
+[SetConfiguration](https://github.com/jxcharlie1991/ToyProject/wiki/SetConfiguration)
+
 [RobotChallenge](https://github.com/jxcharlie1991/ToyProject/wiki/RobotChallenge)
