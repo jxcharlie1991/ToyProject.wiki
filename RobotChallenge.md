@@ -1,5 +1,4 @@
 ### [Back to Home page](https://github.com/jxcharlie1991/ToyProject/wiki)
-### [See Code](https://github.com/jxcharlie1991/ToyProject/tree/main/RobotChallenge)
 ### [See Guidence](https://github.com/jxcharlie1991/ToyProject/blob/main/RobotChallenge/README.md)
 
 This code challenge should be a showcase of your programming skills. We encourage you to slightly over engineer your solution with good class design principles applied, good function names, variable names and a well structured program.
