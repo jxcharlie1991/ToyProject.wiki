@@ -1,4 +1,5 @@
 ### [Back to Home page](https://github.com/jxcharlie1991/ToyProject/wiki)
+### [See Code](https://github.com/jxcharlie1991/ToyProject/tree/main/CProgramRemove)
 
 Write a shell script (to run on the **Bourne** shell) that can be used to remove some old C programs you no longer wish to keep. When the script is run with no arguments supplied, it picks up each C program from the current directory and lists the first 10 lines (hint: research the **head** command). It then prompts for deletion of the file (the user can then choose to delete or not to delete the file). When the user supplies arguments (C program file names) with the script, it works on those files only.
 
