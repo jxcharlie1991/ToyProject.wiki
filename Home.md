@@ -8,4 +8,4 @@ Each project would have descriptions, solutions and sometimes would have test ou
 
 [SetConfiguration](https://github.com/jxcharlie1991/ToyProject/wiki/SetConfiguration)
 
-[RobotChallenge](https://github.com/jxcharlie1991/ToyProject/wiki/RobotChallenge)
+[Robot Challenge](https://github.com/jxcharlie1991/ROBOT-CHALLENGE/wiki) is a simulation of a toy robot moving on a square tabletop, of dimensions 5 units x 5 units.
